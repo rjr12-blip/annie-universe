@@ -84,16 +84,6 @@ The experience is designed as a sequence, not a pile of effects. Each moment lea
 
 The page includes contextual prompts to help visitors discover interactions. It also responds to the browser's reduced-motion preference.
 
-## Art direction
-
-Annie Universe uses a restrained celestial palette: **midnight blue, soft rose, warm gold and lavender**. Expressive serif typography gives the story its character; a clean sans-serif keeps controls and supporting text readable.
-
-The visual effects are there to support the emotion, not compete with it. The same principle guides this README: strong hierarchy, purposeful artwork, clear technical explanations and enough breathing room to make everything easy to scan.
-
-<p align="center">
-  <img src="assets/readme/annie-universe-wordmark.svg" alt="Annie Universe celestial identity artwork" width="88%">
-</p>
-
 ## Inside the build
 
 The website is intentionally lightweight. The browser renders the page, applies the embedded styles and runs the interaction logic. Canvas layers handle atmospheric effects, while ordinary HTML elements provide the content and controls.
@@ -102,64 +92,9 @@ The website is intentionally lightweight. The browser renders the page, applies 
   <img src="https://raw.githubusercontent.com/rjr12-blip/annie-universe/main/assets/readme/frontend-architecture.svg" alt="Frontend architecture: one index.html contains HTML, CSS and JavaScript; JavaScript coordinates Canvas effects, audio playback and DOM interactions inside the browser. Static hosting serves the files without an application backend or database." width="100%">
 </p>
 
-### The implementation, layer by layer
-
-| Layer | Responsibility |
-|:--|:--|
-| **HTML5** | Content, page sections, buttons, inputs and accessible labels |
-| **CSS3** | Responsive layout, typography, visual theme, transitions and motion |
-| **Vanilla JavaScript** | Page flow, music controls, candle states, wish interaction, replay and event handling |
-| **Canvas API** | Stars, particles, fireworks and atmospheric effects |
-| **Audio asset** | The accompanying MP3 soundtrack, controlled by the visitor |
-| **GitHub Pages** | Static hosting for the website |
-
-### The experience flow
-
-```mermaid
-flowchart LR
-    A["Open the link"] --> B["Enter the night sky"]
-    B --> C["Discover the story"]
-    C --> D["Celebrate the birthday"]
-    D --> E["Light the candles"]
-    E --> F["Make a wish"]
-    F --> G["Enjoy the finale"]
-    G --> H["Replay the moment"]
-    classDef first fill:#24223b,stroke:#b9a7ee,color:#fff
-    classDef last fill:#30253b,stroke:#e8c99a,color:#fff
-    class A first
-    class H last
-```
-
-### Why a single HTML file?
-
-The complete frontend lives in `index.html`, with CSS and JavaScript kept inline. That keeps the project easy to open, inspect and customize without a framework, package manager, build step or backend service.
-
-It is a deliberate trade-off: portability and approachability matter more here than a complex application structure.
-
-## Technology
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript technologies" height="52">
-</p>
-
-| Technology | How it is used |
-|:--|:--|
-| **HTML5** | Semantic page structure and interactive controls |
-| **CSS3** | Responsive presentation, visual effects and animation |
-| **Vanilla JavaScript** | Interaction behavior without a framework |
-| **Canvas API** | Animated stars, particles and celebration effects |
-| **Google Fonts** | Cormorant Garamond, Outfit and Great Vibes, with fallbacks |
-| **GitHub Pages** | Static deployment |
-
 ## Getting started
 
-No installation, dependencies or build command are required.
-
-1. Clone or download this repository.
-2. Keep `index.html` and `annie_tu_yun_hi_muskurana.mp3` in the same directory.
-3. Open `index.html` in a modern browser.
-
-To publish your own version, deploy the project folder through GitHub Pages or another static hosting provider.
+No installation or build step is needed. Download the repository and open the live website, or open `index.html` locally. To publish your own version, enable GitHub Pages for your repository.
 
 ## Make it yours
 
@@ -172,41 +107,6 @@ Annie Universe is intended to be adapted. Before sharing your version, replace t
 5. **Review the whole file.** Search for original names and personal details; some may appear in more than one place.
 6. **Test on a phone.** Check the introduction, scrolling, music control, candle interactions, wish input and replay.
 7. **Publish and share.** Host the customized folder as a static site and send its link.
-
-## Repository structure
-
-```text
-annie-universe/
-├── assets/
-│   ├── .gitkeep
-│   ├── readme/
-│   │   ├── annie-universe-wordmark.svg
-│   │   ├── experience-journey.svg
-│   │   └── frontend-architecture.svg
-│   └── file_000000003ea892a7a85d52d23256ba88.png
-├── index.html
-├── annie_tu_yun_hi_muskurana.mp3
-└── README.md
-```
-
-| File | Purpose |
-|:--|:--|
-| `index.html` | Complete website, including inline CSS and JavaScript |
-| `annie_tu_yun_hi_muskurana.mp3` | Background soundtrack |
-| `assets/file_000000003ea892a7a85d52d23256ba88.png` | Approved README cover artwork |
-| `assets/readme/annie-universe-wordmark.svg` | Original celestial wordmark |
-| `assets/readme/experience-journey.svg` | Illustrated visitor journey |
-| `assets/readme/frontend-architecture.svg` | Frontend architecture illustration |
-| `README.md` | Project overview and documentation |
-
-## Browser notes
-
-- A modern mobile or desktop browser is recommended.
-- Browsers can restrict audio autoplay. Visitors can start playback using the on-page music control.
-- Google Fonts are loaded online; fallback fonts are provided.
-- The page responds to the browser's reduced-motion preference.
-- The project does not require an account, application server or database.
-- The wish interaction is a local visual effect; the typed wish is not submitted to a backend.
 
 ---
 
