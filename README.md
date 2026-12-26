@@ -1,131 +1,150 @@
-# Annie Universe 🌙
+<p align="center">
+  <img src="assets/file_000000003ea892a7a85d52d23256ba88.png" alt="A joyful long-distance birthday surprise: someone opens a personal birthday website on her phone and feels special" width="100%">
+</p>
+
+<h1 align="center">🌙 Annie Universe</h1>
 
 <p align="center">
-  <strong>A little corner of the internet, made to help someone feel special.</strong>
+  <strong>A little universe, made for someone who deserves to feel unforgettable.</strong>
 </p>
 
 <p align="center">
-  <em>One thoughtful link. One unexpected surprise. One very happy smile.</em>
-</p>
-
-<p align="center">
-  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>↗ OPEN THE LIVE ANNIE UNIVERSE EXPERIENCE</strong></a>
+  <em>One link sent across the distance. One beautiful surprise. One smile that makes it all worthwhile.</em>
 </p>
 
 <p align="center">
   <a href="https://rjr12-blip.github.io/annie-universe/">
-    <img src="https://img.shields.io/badge/OPEN_LIVE_EXPERIENCE-9b78e8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open the live Annie Universe website">
+    <img src="https://img.shields.io/badge/✦_ENTER_ANNIE_UNIVERSE-9B78E8?style=for-the-badge&labelColor=171923" alt="Open the live experience">
   </a>
-  <img src="https://img.shields.io/badge/HTML5-CSS3-JavaScript-171923?style=for-the-badge" alt="Built with HTML, CSS and JavaScript">
-  <img src="https://img.shields.io/badge/HOSTED-GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Hosted on GitHub Pages">
 </p>
 
 <p align="center">
-  **Live website:** [rjr12-blip.github.io/annie-universe](https://rjr12-blip.github.io/annie-universe/)
+  <img src="https://img.shields.io/badge/HTML5-Structure-EA6B43?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Visuals-6C9CEB?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-Interactions-E9C94A?style=flat-square&logo=javascript&logoColor=171923" alt="JavaScript">
+  <img src="https://img.shields.io/badge/GitHub_Pages-Deployment-8B8B9A?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
 </p>
 
 ---
 
-## 💗 About the project
+## ✨ A birthday surprise, made personal
 
-**Annie Universe** is a mobile-friendly, interactive birthday experience created as a personal gift for someone living far away. Instead of sending only a conventional birthday message, the creator shares a link to a small, carefully designed website that turns the moment into something memorable.
+**Annie Universe** is an interactive birthday experience built around a simple idea: distance should not stop someone from making another person feel special.
 
-The experience combines a calm night-sky atmosphere, heartfelt messages, music, gentle animations, and a birthday cake with candles the visitor can interact with. Its purpose is simple: use the web to make someone feel remembered, appreciated, and special—even across distance.
+Instead of sending only a birthday text, the creator shares a personal link. When it opens, a quiet night sky, thoughtful words, music, gentle motion, and little interactive moments turn that link into a gift.
 
-Although this version was made for one person, the idea can be adapted into a birthday surprise for a friend, sibling, partner, or anyone who deserves a thoughtful celebration.
+It was created as a long-distance surprise inspired by the connection between **Bhutan and Bangladesh**. The project is personal in origin, but its idea is open to anyone who wants to make a friend, sibling, partner, or loved one smile.
 
-## ✨ The experience
+> *A small corner of the internet. A thoughtful gesture. A moment that belongs to someone.*
 
-- **A cinematic introduction** — a moonlit loading sequence with a short, story-like set of messages.
-- **A celestial visual world** — a dark night-sky palette, glowing moon, stars, shooting stars, drifting constellations, and delicate butterflies.
-- **A personal story** — sections that share the meaning behind the connection and the birthday surprise.
-- **A heartfelt birthday letter** — warm wishes and a personal closing message.
-- **Interactive birthday cake** — light five candles, make a wish, blow them out, and relight them.
-- **Send a wish to the stars** — visitors can type a short wish and trigger a visual celebration.
-- **Music controls** — optional background music with an on-page control.
-- **Small celebratory details** — confetti, sparkles, floating petals, emoji bursts, contextual hints, and a replay action.
-- **Responsive layout** — designed to work on phone screens as well as larger displays.
-- **Motion accessibility** — respects the device's reduced-motion preference for visitors who request less animation.
+<p align="center">
+  <strong>Made with care, across distance, under the same sky. 🌙</strong>
+</p>
 
-## 🛠️ Built with
+## 💫 Inside the experience
 
-| Technology | Role |
+| Moment | What the visitor discovers |
 | --- | --- |
-| HTML5 | Page structure and content |
-| CSS3 | Layout, responsive styling, typography, transitions, and visual effects |
-| Vanilla JavaScript | Interactions, animation timing, canvas effects, music controls, and visitor guidance |
-| HTML Canvas API | Stars, particles, fireworks, butterflies, and shooting-star effects |
-| Google Fonts | Cormorant Garamond, Outfit, and Great Vibes |
+| **The arrival** | A cinematic moonlit introduction that gently welcomes the visitor. |
+| **The night sky** | A celestial atmosphere with a glowing moon, stars, shooting stars, constellations, and delicate animated details. |
+| **The story** | Personal sections that give the surprise its meaning and context. |
+| **The birthday letter** | A heartfelt message written for the person being celebrated. |
+| **The birthday cake** | Five interactive candles to light, make a wish, blow out, and relight. |
+| **A wish to the stars** | A visitor can write a wish and trigger a visual celebration. |
+| **The soundtrack** | Optional background music with an on-page control. |
+| **The little details** | Confetti, sparkles, floating petals, emoji bursts, hints, and a replay action. |
 
-This is a **front-end-only project**. It does not require a framework, backend server, database, account system, or build step. The styling and JavaScript are kept inside the HTML document so the experience can be hosted as a simple static website.
+The layout is responsive and designed with phone screens in mind. It also respects the device's reduced-motion preference.
 
-## 🧩 How it works
+## 🪄 Built simply. Designed with feeling.
 
-The browser loads the HTML document, which contains the page content, styles, and scripts. CSS creates the visual system and responsive layout. JavaScript then connects the interactive elements and runs the decorative effects.
+This project uses the browser's native technologies—no framework, build pipeline, backend, or database is required.
+
+| Technology | Purpose |
+| --- | --- |
+| **HTML5** | Semantic page structure and content |
+| **CSS3** | Responsive layout, visual styling, typography, transitions, and animation |
+| **Vanilla JavaScript** | User interactions, timing, music controls, and experience logic |
+| **HTML Canvas API** | Animated stars, particles, fireworks, butterflies, and shooting-star effects |
+| **Google Fonts** | Cormorant Garamond, Outfit, and Great Vibes |
+
+The HTML, CSS, and JavaScript are intentionally kept together in one main document. This keeps the project lightweight and straightforward to personalize and host as a static website.
+
+## 🧭 How the experience flows
 
 ```mermaid
 flowchart TD
-    A[Visitor opens the shared link] --> B[HTML document loads]
-    B --> C[CSS builds the responsive birthday experience]
-    B --> D[JavaScript initializes interactions and effects]
-    D --> E[Intro and night-sky animations]
-    E --> F[Personal story and birthday message]
-    F --> G[Interactive cake and wish input]
-    G --> H[Music, celebration effects, and replay]
+    A["A link is shared"] --> B["Visitor opens the website"]
+    B --> C["Moonlit introduction"]
+    C --> D["Personal story and birthday message"]
+    D --> E["Interactive cake and wish"]
+    E --> F["Music and celebration effects"]
+    F --> G["A moment to remember"]
 ```
 
-There is no server-side processing: the interactions run in the visitor's browser. The music file is stored alongside the HTML document and loaded by the browser when requested.
+The browser loads `index.html`. Its embedded CSS creates the visual experience, while its JavaScript initializes the interactions and visual effects. The audio file is loaded locally by the browser when the visitor chooses to play the music.
+
+There is no server-side processing. The wish interaction is a local visual effect; typed wishes are not sent to a server.
+
+## 🎁 Make it your own
+
+Annie Universe can become a birthday gift for someone in your life.
+
+1. **Personalize the words.** Open `index.html` and replace the recipient's name and existing messages.
+2. **Make the story yours.** Rewrite the personal story and birthday letter to reflect your own connection.
+3. **Update the sign-off.** Change the sender's name, location, and any original-version references.
+4. **Choose your soundtrack.** Add an audio file beside `index.html` and update the `MUSIC_FILE` value in the script. Use music you have permission to share.
+5. **Preview on mobile.** Test the introduction, music control, candle interactions, wish input, and replay action on a phone.
+6. **Share your surprise.** Publish the folder as a static website and send its link to the person you're celebrating.
+
+**Before publishing:** search the full HTML file for the original recipient and sender details. Personal text can appear in multiple places, so review the entire page to avoid leaving anything from the original version behind.
+
+## 🚀 Run it locally
+
+No installation or build step is needed.
+
+1. Download or clone this repository.
+2. Keep `index.html` and `annie_tu_yun_hi_muskurana.mp3` in the same folder.
+3. Open `index.html` in a modern browser.
+
+For public sharing, deploy the repository with GitHub Pages or another static hosting provider.
 
 ## 📁 Project structure
 
 ```text
 annie-universe/
-├── README.md
+├── assets/
+│   └── file_000000003ea892a7a85d52d23256ba88.png
 ├── index.html
-└── annie_tu_yun_hi_muskurana.mp3
+├── annie_tu_yun_hi_muskurana.mp3
+└── README.md
 ```
 
-The main experience lives in `index.html` as one self-contained document, with its CSS and JavaScript inline. The approved cinematic cover artwork is being prepared for `assets/annie-universe-cover.png`; the repository will use the original approved image rather than a substitute.
+- `index.html` — the complete birthday experience, including inline CSS and JavaScript.
+- `annie_tu_yun_hi_muskurana.mp3` — the optional background soundtrack.
+- `assets/` — the README cover artwork.
 
-## 🎁 Make it your own
+## 📱 A few practical notes
 
-You can adapt this project into a birthday gift for someone in your life.
+- A modern mobile or desktop browser is recommended.
+- Browsers may block automatic audio playback; visitors can start the music using the on-page control.
+- Google Fonts are loaded online. Fallback fonts are provided if they cannot be reached.
+- Reduced-motion preferences are respected for visitors who request less animation.
+- The website does not require an account, collect visitor data, or send typed wishes to a server.
 
-1. **Start with the message.** Open the HTML file and search for the recipient's name and the existing personal messages. Replace them with your own words.
-2. **Tell your story.** Rewrite the story and letter sections so they reflect your own connection. Keep only details you are comfortable sharing.
-3. **Personalize the ending.** Change the sender's name, location, sign-off, and any references that belong to the original version.
-4. **Choose your music.** Add your own audio file beside the HTML document and update the `MUSIC_FILE` value in the script to match its filename. Make sure you have permission to use the audio.
-5. **Preview on a phone.** Test the full experience on a mobile browser, including the music control, candle interactions, wish input, and replay button.
-6. **Publish and share.** Host the files on GitHub Pages or another static hosting service, then send the resulting link to the person you are celebrating.
+---
 
-**Tip:** Search the HTML for the current recipient and sender names before publishing. Personal text appears in more than one section, so check the entire page to avoid leaving details from the original version behind.
+<p align="center">
+  <strong>Not every gift needs a box.</strong><br>
+  <em>Sometimes, all it takes is a link—and the feeling that someone remembered.</em>
+</p>
 
-## 🚀 Run locally
-
-No installation or build tools are required.
-
-1. Download or clone this repository.
-2. Keep `index.html` and the MP3 in the same folder.
-3. Open `index.html` in a modern browser.
-
-For public sharing, publish the project as a static site. GitHub Pages can host it directly from a repository branch.
-
-## 📱 Compatibility and notes
-
-- Built with mobile use in mind; a modern browser is recommended.
-- Background audio may require a visitor to tap the music control because browsers commonly restrict autoplay.
-- Google Fonts are loaded from Google's font servers, so the selected typefaces require an internet connection. System fallback fonts remain available.
-- Decorative motion is reduced when the visitor's operating system or browser requests reduced motion.
-- This project does not collect visitor data or submit typed wishes to a server. The wish interaction is a local visual effect in the browser.
-
-## ❤️ The idea behind it
-
-A website does not need to be huge to mean something. Sometimes a small, personal experience—made with patience and shared at the right moment—is enough to make someone smile.
-
-**Made with care, across distance, under the same sky.** 🌙
+<p align="center">
+  <a href="https://rjr12-blip.github.io/annie-universe/">Visit Annie Universe ↗</a>
+</p>
 
 ---
 
 ## 📄 License
 
-No license has been added yet. If you want others to reuse, modify, and redistribute this project, choose and add an appropriate open-source license before presenting it as openly licensed.
+No license has been added yet. If you want others to reuse, modify, and redistribute this project, add an appropriate open-source license before describing it as openly licensed.
