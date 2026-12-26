@@ -8,6 +8,22 @@
   <em>One thoughtful link. One unexpected surprise. One very happy smile.</em>
 </p>
 
+<p align="center">
+  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>↗ OPEN THE LIVE ANNIE UNIVERSE EXPERIENCE</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://rjr12-blip.github.io/annie-universe/">
+    <img src="https://img.shields.io/badge/OPEN_LIVE_EXPERIENCE-9b78e8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open the live Annie Universe website">
+  </a>
+  <img src="https://img.shields.io/badge/HTML5-CSS3-JavaScript-171923?style=for-the-badge" alt="Built with HTML, CSS and JavaScript">
+  <img src="https://img.shields.io/badge/HOSTED-GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Hosted on GitHub Pages">
+</p>
+
+<p align="center">
+  **Live website:** [rjr12-blip.github.io/annie-universe](https://rjr12-blip.github.io/annie-universe/)
+</p>
+
 ---
 
 ## 💗 About the project
@@ -69,7 +85,7 @@ annie-universe/
 └── annie_tu_yun_hi_muskurana.mp3
 ```
 
-The main experience lives in `index.html` as one self-contained document, with its CSS and JavaScript inline. The approved cover artwork will be added under `assets/` once the original image file is available for upload.
+The main experience lives in `index.html` as one self-contained document, with its CSS and JavaScript inline. The approved cinematic cover artwork is being prepared for `assets/annie-universe-cover.png`; the repository will use the original approved image rather than a substitute.
 
 ## 🎁 Make it your own
 
