@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/file_000000003ea892a7a85d52d23256ba88.png"
-       alt="A joyful long-distance birthday surprise: a woman discovers a personal birthday website on her phone in a warm, flower-filled room."
+       alt="A woman discovers a personal birthday surprise on her phone in a warm, flower-filled room."
        width="100%">
 </p>
 
@@ -9,122 +9,140 @@
 </p>
 
 <p align="center">
-  <a href="https://rjr12-blip.github.io/annie-universe/">
-    <img src="https://img.shields.io/badge/OPEN_THE_EXPERIENCE-9B82D7?style=for-the-badge&labelColor=111426" alt="Open the Annie Universe experience">
-  </a>
+  <a href="https://rjr12-blip.github.io/annie-universe/"><img src="https://img.shields.io/badge/ENTER_THE_EXPERIENCE-9B82D7?style=for-the-badge&labelColor=101528" alt="Enter Annie Universe"></a>
   &nbsp;
-  <a href="#-getting-started">
-    <img src="https://img.shields.io/badge/EXPLORE_THE_PROJECT-252A40?style=for-the-badge&labelColor=111426" alt="Explore the project documentation">
-  </a>
+  <a href="#getting-started"><img src="https://img.shields.io/badge/GETTING_STARTED-29243B?style=for-the-badge&labelColor=101528" alt="Getting started"></a>
+  &nbsp;
+  <a href="#inside-the-build"><img src="https://img.shields.io/badge/INSIDE_THE_BUILD-BA91A9?style=for-the-badge&labelColor=101528" alt="Inside the build"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-Structure-E66B4E?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-Visual_system-729DE2?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Vanilla_JavaScript-Interactions-E5C65B?style=flat-square&logo=javascript&logoColor=171923" alt="Vanilla JavaScript">
-  <img src="https://img.shields.io/badge/Canvas_API-Visual_effects-9B82D7?style=flat-square" alt="Canvas API">
-  <img src="https://img.shields.io/badge/GitHub_Pages-Static_deployment-8C91A8?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/JavaScript-Interactions-E5C65B?style=flat-square&logo=javascript&logoColor=171923" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Canvas_API-Effects-9B82D7?style=flat-square" alt="Canvas API">
+  <img src="https://img.shields.io/badge/No_framework-Vanilla-8F9AB5?style=flat-square" alt="No framework">
+  <img src="https://img.shields.io/badge/Static_hosting-GitHub_Pages-8C91A8?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
 </p>
 
 <p align="center">
-  <em>A personal birthday experience built to make someone feel remembered — wherever they are.</em>
+  <em>One link. A thousand little details. A birthday surprise that travels farther than distance.</em>
 </p>
 
 ---
 
-## The project
+<p align="center">
+  <a href="#the-idea">THE IDEA</a> &nbsp;·&nbsp;
+  <a href="#the-experience">THE EXPERIENCE</a> &nbsp;·&nbsp;
+  <a href="#inside-the-build">THE BUILD</a> &nbsp;·&nbsp;
+  <a href="#make-it-yours">MAKE IT YOURS</a>
+</p>
 
-**Annie Universe** turns a birthday message into an interactive little world. A link is shared; the person receiving it opens a moonlit experience filled with personal words, a soundtrack, animated skies and small moments they can take part in.
+## The idea
 
-The original idea came from a long-distance connection between **Bhutan and Bangladesh**. The project is designed to be adapted beyond that story: for a friend, sibling, partner or anyone who deserves a thoughtful surprise.
+**Annie Universe** turns a birthday message into a small, interactive world. Someone shares a link; the person receiving it opens a moonlit experience filled with personal words, a soundtrack, animated skies and little moments they can take part in.
+
+The original inspiration is a long-distance connection between **Bhutan and Bangladesh**. The project can be personalized for someone else, too — a friend, sibling, partner or anyone who deserves to feel remembered.
 
 > *A thoughtful moment can travel farther than the person sending it.*
 
-### At a glance
-
-| | |
-|:--|:--|
-| **Project type** | Personal, interactive birthday website |
-| **Built with** | HTML5, CSS3, Vanilla JavaScript and Canvas |
-| **Architecture** | Single-page, single-file frontend |
-| **Entry point** | `index.html` |
-| **Backend required** | No |
-| **Deployment model** | Static website hosting |
-| **Primary design focus** | Mobile-first experience and atmospheric storytelling |
+<table>
+  <tr>
+    <td width="33%" align="center"><strong>✦ PERSONAL</strong><br><sub>Made around a real message and a real person.</sub></td>
+    <td width="34%" align="center"><strong>☾ IMMERSIVE</strong><br><sub>A night-sky atmosphere with interactive moments.</sub></td>
+    <td width="33%" align="center"><strong>⌘ LIGHTWEIGHT</strong><br><sub>A single-file frontend with no app backend.</sub></td>
+  </tr>
+</table>
 
 ## The experience
 
-The page is designed as a sequence of small, connected moments rather than a collection of unrelated effects.
+The experience is designed as a sequence, not a pile of effects. Each moment leads naturally into the next.
 
-| Moment | Experience |
+<p align="center">
+  <img src="assets/readme/experience-journey.svg" alt="An illustrated eight-step journey through Annie Universe: arrival, night sky, personal story, birthday message, candle moment, wish, sound and light, and the memory." width="100%">
+</p>
+
+### The details that make the moment
+
+| ✧ Moment | What happens |
 |:--|:--|
 | **The arrival** | A cinematic loading sequence introduces the atmosphere. |
-| **The night sky** | Stars, constellations and shooting stars create a living backdrop. |
-| **The personal message** | Dedicated story and birthday-message sections make the experience personal. |
+| **The night sky** | Animated stars, constellations and shooting stars create a living backdrop. |
+| **The personal story** | Dedicated story and birthday-message sections make the experience personal. |
 | **The birthday cake** | Five interactive candles can be lit, blown out and relit. |
 | **The wish** | A visitor can write a wish and send it into a visual celebration. |
 | **The soundtrack** | Background music is available through an on-page control. |
 | **The celebration** | Confetti, sparkles, petals, butterflies and fireworks add motion and delight. |
 | **The return** | A replay interaction lets the visitor begin the journey again. |
 
-The experience includes contextual prompts to help visitors discover the interactions. Motion-sensitive visitors are also considered through the browser's reduced-motion preference.
+The page includes contextual prompts to help visitors discover interactions. It also responds to the browser's reduced-motion preference.
 
-## Design direction
+## Art direction
 
-Annie Universe uses a restrained celestial visual language: deep midnight tones, soft rose, warm gold and lavender. Typography combines expressive serif lettering with a clean sans-serif interface. The visual effects support the story; they are not the story themselves.
+Annie Universe uses a restrained celestial palette: **midnight blue, soft rose, warm gold and lavender**. Expressive serif typography gives the story its character; a clean sans-serif keeps controls and supporting text readable.
 
-The README follows the same principle: an editorial presentation with a clear information hierarchy, original project artwork and technical documentation that remains easy to scan.
+The visual effects are there to support the emotion, not compete with it. The same principle guides this README: strong hierarchy, purposeful artwork, clear technical explanations and enough breathing room to make everything easy to scan.
 
-## How the experience is put together
+<p align="center">
+  <img src="assets/readme/annie-universe-wordmark.svg" alt="Annie Universe celestial identity artwork" width="88%">
+</p>
+
+## Inside the build
 
 The website is intentionally lightweight. The browser renders the page, applies the embedded styles and runs the interaction logic. Canvas layers handle atmospheric effects, while ordinary HTML elements provide the content and controls.
 
-```mermaid
-flowchart TD
-    A["Visitor receives the birthday link"] --> B["Opens index.html"]
-    B --> C["Introduction and night-sky atmosphere"]
-    C --> D["Personal story and birthday message"]
-    D --> E["Interactive cake and candle moment"]
-    E --> F["Write and send a wish"]
-    F --> G["Music and celebration effects"]
-    G --> H["Replay or leave with the memory"]
+<p align="center">
+  <img src="assets/readme/frontend-architecture.svg" alt="Frontend architecture: one index.html contains HTML, CSS and JavaScript; JavaScript coordinates Canvas effects, audio playback and DOM interactions inside the browser. Static hosting serves the files without an application backend or database." width="100%">
+</p>
 
-    classDef start fill:#20243a,stroke:#b9a7ee,color:#f5f1ff
-    classDef moment fill:#171d31,stroke:#d7b5c5,color:#f5eff4
-    classDef finish fill:#29233a,stroke:#e5c58f,color:#fff4df
-    class A start
-    class B,C,D,E,F,G moment
-    class H finish
-```
-
-### Implementation overview
+### The implementation, layer by layer
 
 | Layer | Responsibility |
 |:--|:--|
-| **HTML** | Content, page sections, buttons, inputs and accessible labels |
-| **CSS** | Responsive layout, typography, visual theme, transitions and motion |
-| **JavaScript** | Page flow, music controls, candle states, wish interaction, replay and event handling |
-| **Canvas API** | Stars, particles, fireworks and other atmospheric effects |
+| **HTML5** | Content, page sections, buttons, inputs and accessible labels |
+| **CSS3** | Responsive layout, typography, visual theme, transitions and motion |
+| **Vanilla JavaScript** | Page flow, music controls, candle states, wish interaction, replay and event handling |
+| **Canvas API** | Stars, particles, fireworks and atmospheric effects |
 | **Audio asset** | The accompanying MP3 soundtrack, controlled by the visitor |
+| **GitHub Pages** | Static hosting for the website |
 
-### Why keep it in one HTML file?
+### The experience flow
 
-The core experience lives in a single `index.html`, with CSS and JavaScript kept inline. This keeps the project easy to open, inspect and customize without a framework, package manager, build step or backend service.
+```mermaid
+flowchart LR
+    A["Open the link"] --> B["Enter the night sky"]
+    B --> C["Discover the story"]
+    C --> D["Celebrate the birthday"]
+    D --> E["Light the candles"]
+    E --> F["Make a wish"]
+    F --> G["Enjoy the finale"]
+    G --> H["Replay the moment"]
+    classDef first fill:#24223b,stroke:#b9a7ee,color:#fff
+    classDef last fill:#30253b,stroke:#e8c99a,color:#fff
+    class A first
+    class H last
+```
 
-That is a deliberate trade-off: the project prioritizes portability and approachability over a more elaborate application structure.
+### Why a single HTML file?
+
+The complete frontend lives in `index.html`, with CSS and JavaScript kept inline. That keeps the project easy to open, inspect and customize without a framework, package manager, build step or backend service.
+
+It is a deliberate trade-off: portability and approachability matter more here than a complex application structure.
 
 ## Technology
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" height="38">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript technologies" height="52">
 </p>
 
-- **HTML5** — semantic page structure and interactive controls.
-- **CSS3** — responsive presentation, visual effects and animation.
-- **Vanilla JavaScript** — application flow and interaction behavior without a framework.
-- **Canvas API** — animated stars, particles and celebration effects.
-- **Google Fonts** — Cormorant Garamond, Outfit and Great Vibes, with fallback fonts.
-- **GitHub Pages** — static hosting.
+| Technology | How it is used |
+|:--|:--|
+| **HTML5** | Semantic page structure and interactive controls |
+| **CSS3** | Responsive presentation, visual effects and animation |
+| **Vanilla JavaScript** | Interaction behavior without a framework |
+| **Canvas API** | Animated stars, particles and celebration effects |
+| **Google Fonts** | Cormorant Garamond, Outfit and Great Vibes, with fallbacks |
+| **GitHub Pages** | Static deployment |
 
 ## Getting started
 
@@ -136,15 +154,15 @@ No installation, dependencies or build command are required.
 
 To publish your own version, deploy the project folder through GitHub Pages or another static hosting provider.
 
-## Personalize the experience
+## Make it yours
 
-The project is intended to be adapted. Make the content your own before sharing it.
+Annie Universe is intended to be adapted. Before sharing your version, replace the original personal details and make the story your own.
 
 1. **Update the recipient.** Open `index.html` and replace the original recipient's name and personal references.
-2. **Rewrite the story.** Adjust the birthday message and letter so they reflect your own relationship.
-3. **Change the sender details.** Review sign-offs, locations and any references to the original version.
-4. **Choose the soundtrack.** Add an audio file beside `index.html` and update the `MUSIC_FILE` value in the script. Use audio you have permission to distribute.
-5. **Review every section.** Search the complete HTML file for the original names and personal details; some text may appear in more than one place.
+2. **Rewrite the story.** Adjust the birthday message and letter to reflect your own relationship.
+3. **Change the sender details.** Review sign-offs, locations and references to the original version.
+4. **Choose your soundtrack.** Add an audio file beside `index.html` and update the `MUSIC_FILE` value in the script. Use audio you have permission to distribute.
+5. **Review the whole file.** Search for original names and personal details; some may appear in more than one place.
 6. **Test on a phone.** Check the introduction, scrolling, music control, candle interactions, wish input and replay.
 7. **Publish and share.** Host the customized folder as a static site and send its link.
 
@@ -155,7 +173,9 @@ annie-universe/
 ├── assets/
 │   ├── .gitkeep
 │   ├── readme/
-│   │   └── annie-universe-wordmark.svg
+│   │   ├── annie-universe-wordmark.svg
+│   │   ├── experience-journey.svg
+│   │   └── frontend-architecture.svg
 │   └── file_000000003ea892a7a85d52d23256ba88.png
 ├── index.html
 ├── annie_tu_yun_hi_muskurana.mp3
@@ -167,10 +187,12 @@ annie-universe/
 | `index.html` | Complete website, including inline CSS and JavaScript |
 | `annie_tu_yun_hi_muskurana.mp3` | Background soundtrack |
 | `assets/file_000000003ea892a7a85d52d23256ba88.png` | Approved README cover artwork |
-| `assets/readme/annie-universe-wordmark.svg` | Custom vector identity artwork for this README |
+| `assets/readme/annie-universe-wordmark.svg` | Original celestial wordmark |
+| `assets/readme/experience-journey.svg` | Illustrated visitor journey |
+| `assets/readme/frontend-architecture.svg` | Frontend architecture illustration |
 | `README.md` | Project overview and documentation |
 
-## Browser and implementation notes
+## Browser notes
 
 - A modern mobile or desktop browser is recommended.
 - Browsers can restrict audio autoplay. Visitors can start playback using the on-page music control.
@@ -179,13 +201,11 @@ annie-universe/
 - The project does not require an account, application server or database.
 - The wish interaction is a local visual effect; the typed wish is not submitted to a backend.
 
-## Project principles
-
-**Personal by design. Lightweight by choice. Built for the moment.**
-
-Annie Universe is a small example of how front-end fundamentals can create an experience that feels personal. It combines familiar browser technologies with deliberate visual design, interaction and storytelling.
-
 ---
+
+<p align="center">
+  <sub>MADE WITH CARE · BUILT WITH THE WEB · SHARED ACROSS DISTANCE</sub>
+</p>
 
 <p align="center">
   <strong>Not every gift needs a box.</strong><br>
@@ -193,9 +213,9 @@ Annie Universe is a small example of how front-end fundamentals can create an ex
 </p>
 
 <p align="center">
-  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>ENTER ANNIE UNIVERSE&nbsp; ↗</strong></a>
+  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>ENTER ANNIE UNIVERSE ↗</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/rjr12-blip/annie-universe"><strong>VIEW SOURCE</strong></a>
+  <a href="https://github.com/rjr12-blip/annie-universe"><strong>EXPLORE THE SOURCE</strong></a>
 </p>
 
 ---
