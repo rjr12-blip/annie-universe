@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/file_000000003ea892a7a85d52d23256ba88.png"
+  <img src="https://raw.githubusercontent.com/rjr12-blip/annie-universe/main/assets/file_000000003ea892a7a85d52d23256ba88.png"
        alt="A woman discovers a personal birthday surprise on her phone in a warm, flower-filled room."
        width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/readme/annie-universe-wordmark.svg" alt="Annie Universe — A little world, made with care" width="100%">
+  <img src="https://raw.githubusercontent.com/rjr12-blip/annie-universe/main/assets/readme/annie-universe-wordmark.svg" alt="Annie Universe — A little world, made with care" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://rjr12-blip.github.io/annie-universe/"><img src="https://img.shields.io/badge/ENTER_THE_EXPERIENCE-9B82D7?style=for-the-badge&labelColor=101528" alt="Enter Annie Universe"></a>
+  <a href="https://rjr12-blip.github.io/annie-universe/"><img src="https://img.shields.io/badge/VIEW_THE_LIVE_WEBSITE-9B82D7?style=for-the-badge&labelColor=101528" alt="View the live Annie Universe website"></a>
   &nbsp;
   <a href="#getting-started"><img src="https://img.shields.io/badge/GETTING_STARTED-29243B?style=for-the-badge&labelColor=101528" alt="Getting started"></a>
   &nbsp;
@@ -27,6 +27,11 @@
 
 <p align="center">
   <em>One link. A thousand little details. A birthday surprise that travels farther than distance.</em>
+</p>
+
+<p align="center">
+  <strong>Want to see the actual website?</strong><br>
+  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>Open the live Annie Universe demo ↗</strong></a>
 </p>
 
 ---
@@ -56,10 +61,10 @@ The original inspiration is a long-distance connection between **Bhutan and Bang
 
 ## The experience
 
-The experience is designed as a sequence, not a pile of effects. Each moment leads naturally into the next.
+The experience is designed as a sequence, not a pile of effects. Each moment leads naturally into the next. The diagram below maps the eight moments visitors move through on the **live, working website**.
 
 <p align="center">
-  <img src="assets/readme/experience-journey.svg" alt="An illustrated eight-step journey through Annie Universe: arrival, night sky, personal story, birthday message, candle moment, wish, sound and light, and the memory." width="100%">
+  <img src="https://raw.githubusercontent.com/rjr12-blip/annie-universe/main/assets/readme/experience-journey.svg" alt="An illustrated eight-step journey through Annie Universe: arrival, night sky, personal story, birthday message, candle moment, wish, sound and light, and the memory." width="100%">
 </p>
 
 ### The details that make the moment
@@ -92,7 +97,7 @@ The visual effects are there to support the emotion, not compete with it. The sa
 The website is intentionally lightweight. The browser renders the page, applies the embedded styles and runs the interaction logic. Canvas layers handle atmospheric effects, while ordinary HTML elements provide the content and controls.
 
 <p align="center">
-  <img src="assets/readme/frontend-architecture.svg" alt="Frontend architecture: one index.html contains HTML, CSS and JavaScript; JavaScript coordinates Canvas effects, audio playback and DOM interactions inside the browser. Static hosting serves the files without an application backend or database." width="100%">
+  <img src="https://raw.githubusercontent.com/rjr12-blip/annie-universe/main/assets/readme/frontend-architecture.svg" alt="Frontend architecture: one index.html contains HTML, CSS and JavaScript; JavaScript coordinates Canvas effects, audio playback and DOM interactions inside the browser. Static hosting serves the files without an application backend or database." width="100%">
 </p>
 
 ### The implementation, layer by layer
@@ -213,7 +218,7 @@ annie-universe/
 </p>
 
 <p align="center">
-  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>ENTER ANNIE UNIVERSE ↗</strong></a>
+  <a href="https://rjr12-blip.github.io/annie-universe/"><strong>VIEW THE LIVE WEBSITE ↗</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/rjr12-blip/annie-universe"><strong>EXPLORE THE SOURCE</strong></a>
 </p>
