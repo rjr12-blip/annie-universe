@@ -1,10 +1,6 @@
 # Annie Universe 🌙
 
 <p align="center">
-  <img src="assets/annie-universe-cover.png" alt="Annie Universe — a long-distance birthday surprise made with care" width="100%">
-</p>
-
-<p align="center">
   <strong>A little corner of the internet, made to help someone feel special.</strong>
 </p>
 
@@ -69,11 +65,11 @@ There is no server-side processing: the interactions run in the visitor's browse
 ```text
 annie-universe/
 ├── README.md
-├── annie_universe_slow_stars_constellations.html
+├── index.html
 └── annie_tu_yun_hi_muskurana.mp3
 ```
 
-The cover artwork is intended to live at `assets/annie-universe-cover.png`. The main HTML file is currently kept as one self-contained document, with its CSS and JavaScript inline.
+The main experience lives in `index.html` as one self-contained document, with its CSS and JavaScript inline. The approved cover artwork will be added under `assets/` once the original image file is available for upload.
 
 ## 🎁 Make it your own
 
@@ -93,8 +89,8 @@ You can adapt this project into a birthday gift for someone in your life.
 No installation or build tools are required.
 
 1. Download or clone this repository.
-2. Keep the HTML file and the MP3 in the same folder.
-3. Open the HTML file in a modern browser.
+2. Keep `index.html` and the MP3 in the same folder.
+3. Open `index.html` in a modern browser.
 
 For public sharing, publish the project as a static site. GitHub Pages can host it directly from a repository branch.
 
