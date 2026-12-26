@@ -153,6 +153,27 @@ html.js .reveal{
 html.js .reveal.in{opacity:1;transform:translate3d(0,0,0)}
 
 /* ══════════ HERO ══════════ */
+#hero{position:relative;isolation:isolate;overflow:hidden;padding-top:clamp(88px,12vh,140px);padding-bottom:9vh}
+#hero::before{content:"";position:absolute;inset:5vh 4vw 4vh;z-index:-1;border:1px solid rgba(255,255,255,.08);border-radius:34px;background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,0));box-shadow:0 28px 90px rgba(0,0,0,.24)}
+.hero-inner{display:flex;flex-direction:column;align-items:center;gap:15px;will-change:transform,opacity;max-width:100%;width:min(1040px,100%)}
+.hero-photo{position:relative;width:min(900px,92vw);height:clamp(190px,35vw,390px);margin:0 auto 1.2rem;border-radius:clamp(18px,3vw,30px);overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 75px rgba(0,0,0,.42),0 0 55px rgba(245,168,192,.10);background:#17101d}
+.hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%;filter:saturate(.92) contrast(1.02)}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,15,.02) 42%,rgba(5,7,15,.52) 100%),linear-gradient(90deg,rgba(5,7,15,.12),transparent 45%,rgba(5,7,15,.08));pointer-events:none}
+.hero-photo-caption{position:absolute;z-index:1;left:clamp(16px,3vw,30px);bottom:clamp(14px,2.6vw,26px);font-family:var(--serif);font-style:italic;font-size:clamp(1rem,2.2vw,1.4rem);letter-spacing:.025em;color:#fff8f1;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+#hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.65rem,8.4vw,5.6rem);line-height:1.02;letter-spacing:-.025em;max-width:100%;text-shadow:0 8px 32px rgba(0,0,0,.24)}
+#hero h1 em{font-style:italic;background:linear-gradient(110deg,#ffe4ee 4%,var(--gold) 52%,#d8c9ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{color:#e2dced;font-weight:400;letter-spacing:.075em;font-size:clamp(.98rem,2.4vw,1.12rem)}
+.hero-whisper{font-family:var(--serif);font-style:italic;color:#b9b5d0;font-size:clamp(1.08rem,2.5vw,1.3rem)}
+.hero-badge{margin-top:1vh;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-soft);border:1px solid rgba(248,205,220,.3);padding:9px 19px;border-radius:999px;background:rgba(248,205,220,.07);backdrop-filter:blur(12px)}
+/* Consistent editorial hierarchy for section titles and subtopics. */
+h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;text-wrap:balance}
+.bday-title{font-size:clamp(2.8rem,8.6vw,5.5rem);line-height:1.02;letter-spacing:-.025em;text-shadow:0 8px 34px rgba(245,168,192,.10)}
+.cake-head{font-size:clamp(1.65rem,4.8vw,2.35rem);line-height:1.2;letter-spacing:.005em;text-wrap:balance}
+.letter h3{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.12;letter-spacing:-.02em;background:linear-gradient(110deg,var(--rose-soft),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lbl{font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);opacity:.92}
+.bn-title{font-family:var(--serif);font-size:clamp(2rem,6vw,3.3rem);font-weight:600;letter-spacing:-.02em;line-height:1.08;background:linear-gradient(110deg,var(--rose-soft),var(--gold),var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
+@media(max-width:600px){#hero{padding-top:90px;padding-bottom:7vh}#hero::before{inset:3vh 10px 3vh;border-radius:24px}.hero-photo{width:94vw;height:clamp(190px,56vw,270px);margin-bottom:.65rem}.hero-photo img{object-position:center 48%}#hero h1{font-size:clamp(2.55rem,11vw,3.6rem)}}
+
 .hero-inner{display:flex;flex-direction:column;align-items:center;gap:15px;will-change:transform,opacity;max-width:100%}
 #hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.25rem,9.4vw,5rem);line-height:1.12;max-width:100%}
 #hero h1 em{font-style:italic;background:linear-gradient(110deg,var(--rose-soft),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -452,6 +473,10 @@ body::before{animation:annieColorDrift 110s ease-in-out infinite alternate;will-
 <header id="hero" class="full">
   <div class="hero-inner" id="heroArt">
     <p class="eyebrow reveal">✨ today is your day ✨</p>
+    <figure class="hero-photo reveal" style="--d:.04s">
+      <img src="assets/annie-universe-cover.png" alt="A heartfelt long-distance birthday surprise, made with love for Annie" fetchpriority="high" decoding="async">
+      <figcaption class="hero-photo-caption">A little universe, made with love ✨</figcaption>
+    </figure>
     <h1 class="reveal" style="--d:.1s">A Little Universe<br>for <em>Annie</em> 💫</h1>
     <p class="hero-sub reveal" style="--d:.2s">a tiny universe, made with care 🌙</p>
     <p class="hero-whisper reveal" style="--d:.3s">some friendships become little constellations ✨</p>
