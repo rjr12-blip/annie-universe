@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
+  <title id="title">Annie Universe</title>
+  <desc id="desc">A refined celestial wordmark with a crescent moon, orbital lines, and small stars in lavender, rose gold, and warm ivory.</desc>
+  <defs>
+    <linearGradient id="type" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0e7"/>
+      <stop offset=".48" stop-color="#f2d4df"/>
+      <stop offset="1" stop-color="#c9b8f4"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d2"/>
+      <stop offset=".55" stop-color="#e8c9d9"/>
+      <stop offset="1" stop-color="#b8a5e9"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#b9a5ed" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#b9a5ed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="430" rx="28" fill="#090d1b"/>
+  <ellipse cx="800" cy="214" rx="620" ry="210" fill="url(#halo)"/>
+  <g fill="none" stroke="#c9b8f4" stroke-opacity=".22">
+    <ellipse cx="800" cy="212" rx="570" ry="144" transform="rotate(-7 800 212)"/>
+    <ellipse cx="800" cy="212" rx="655" ry="178" transform="rotate(8 800 212)" stroke="#e7b9c8" stroke-opacity=".15"/>
+  </g>
+  <g transform="translate(800 105)">
+    <circle r="52" fill="url(#moon)" opacity=".98"/>
+    <circle cx="24" cy="-17" r="49" fill="#090d1b"/>
+    <path d="M-76 0h-26m178 0h26M0-77v-22m0 198v-22" stroke="#e8c79d" stroke-opacity=".55" stroke-width="1.2"/>
+    <circle cx="-67" cy="-42" r="2.5" fill="#f2d6a7"/><circle cx="78" cy="42" r="2" fill="#d6c5f4"/>
+  </g>
+  <g fill="#f3dcb5">
+    <path d="M260 105l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+    <path d="M1320 126l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    <circle cx="385" cy="284" r="2.4"/><circle cx="1210" cy="292" r="2.4"/>
+    <circle cx="485" cy="88" r="1.8"/><circle cx="1115" cy="82" r="1.8"/>
+  </g>
+  <g fill="#c9b8f4">
+    <path d="M350 210l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    <path d="M1245 222l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+  </g>
+  <text x="800" y="260" text-anchor="middle" fill="url(#type)" font-family="Georgia, 'Times New Roman', serif" font-size="88" letter-spacing="7">ANNIE UNIVERSE</text>
+  <path d="M520 294H710m180 0h190" stroke="#d8b9c9" stroke-opacity=".5"/>
+  <circle cx="800" cy="294" r="3.5" fill="#f0d4a9"/>
+  <text x="800" y="342" text-anchor="middle" fill="#c6c2d9" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="7">A LITTLE WORLD, MADE WITH CARE</text>
+  <text x="800" y="378" text-anchor="middle" fill="#8e91ad" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4">A PERSONAL BIRTHDAY EXPERIENCE</text>
+</svg>
