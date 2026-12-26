@@ -153,6 +153,7 @@ The project is intended to be adapted. Make the content your own before sharing 
 ```text
 annie-universe/
 ├── assets/
+│   ├── .gitkeep
 │   ├── readme/
 │   │   └── annie-universe-wordmark.svg
 │   └── file_000000003ea892a7a85d52d23256ba88.png
