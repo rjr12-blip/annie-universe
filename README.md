@@ -63,9 +63,11 @@ The original inspiration is a long-distance connection between **Bhutan and Bang
 
 The experience is designed as a sequence, not a pile of effects. Each moment leads naturally into the next. The diagram below maps the eight moments visitors move through on the **live, working website**.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rjr12-blip/annie-universe/main/assets/readme/experience-journey.svg" alt="An illustrated eight-step journey through Annie Universe: arrival, night sky, personal story, birthday message, candle moment, wish, sound and light, and the memory." width="100%">
-</p>
+<div align="center">
+
+![An illustrated eight-step journey through Annie Universe: arrival, night sky, personal story, birthday message, candle moment, wish, sound and light, and the memory.](https://github.com/rjr12-blip/annie-universe/blob/main/assets/readme/experience-journey.svg?raw=true)
+
+</div>
 
 ### The details that make the moment
 
