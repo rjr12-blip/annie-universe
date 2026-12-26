@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650" role="img" aria-labelledby="t d">
+<title id="t">The Annie Universe experience journey</title><desc id="d">Eight connected moments: arrival, night sky, personal story, birthday message, candle-lit cake, wish, soundtrack and celebration.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10162b"/><stop offset="1" stop-color="#19162c"/></linearGradient>
+ <linearGradient id="line" x2="1"><stop stop-color="#d8a9c6"/><stop offset=".5" stop-color="#e8c99a"/><stop offset="1" stop-color="#b9a7ee"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffe7bd"/><stop offset="1" stop-color="#cdb8f2"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1600" height="650" rx="30" fill="url(#bg)"/>
+<circle cx="1300" cy="90" r="170" fill="#8d72c9" opacity=".12" filter="url(#glow)"/>
+<circle cx="230" cy="560" r="170" fill="#d58cae" opacity=".09" filter="url(#glow)"/>
+<g fill="#f5dfbd" opacity=".7"><circle cx="120" cy="105" r="2"/><circle cx="380" cy="70" r="2"/><circle cx="1450" cy="160" r="2"/><circle cx="1390" cy="540" r="2"/><circle cx="770" cy="90" r="1.7"/><circle cx="1000" cy="570" r="2"/></g>
+<text x="88" y="92" fill="#e8c99a" font-family="Arial,sans-serif" font-size="18" letter-spacing="6">THE EXPERIENCE, IN EIGHT MOMENTS</text>
+<text x="88" y="145" fill="#f6edf5" font-family="Georgia,serif" font-size="42">A little journey made to feel personal.</text>
+<path d="M190 290H1410M190 500H1410" stroke="url(#line)" stroke-width="3" opacity=".6" fill="none"/>
+<path d="M1410 290l-18 -10v20zM190 500l18 -10v20z" fill="#d9bfdc"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g transform="translate(190 290)"><circle r="44" fill="#25223b" stroke="#e4bfd0" stroke-width="2"/><path d="M-15 0h30M0 -15v30" stroke="#f1d9b6" stroke-width="2"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">01 · ARRIVAL</text><text y="111" fill="#b9b6cb" font-size="15">A link opens the door</text></g>
+ <g transform="translate(595 290)"><circle r="44" fill="#25223b" stroke="#c5b7ed" stroke-width="2"/><path d="M0 -20a20 20 0 1 0 20 20A17 17 0 0 1 0 -20" fill="url(#gold)"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">02 · NIGHT SKY</text><text y="111" fill="#b9b6cb" font-size="15">Stars set the atmosphere</text></g>
+ <g transform="translate(1000 290)"><circle r="44" fill="#25223b" stroke="#e4bfd0" stroke-width="2"/><path d="M-17 -14h34v28h-34zM-10 -5h20M-10 2h15" fill="none" stroke="#f1d9b6" stroke-width="2"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">03 · THE STORY</text><text y="111" fill="#b9b6cb" font-size="15">Personal words appear</text></g>
+ <g transform="translate(1410 290)"><circle r="44" fill="#25223b" stroke="#c5b7ed" stroke-width="2"/><path d="M-17 10h34l-4-22h-26zM-12 -12l12-13 12 13" fill="none" stroke="#f1d9b6" stroke-width="2"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">04 · BIRTHDAY</text><text y="111" fill="#b9b6cb" font-size="15">A message for the day</text></g>
+ <g transform="translate(190 500)"><circle r="44" fill="#25223b" stroke="#e4bfd0" stroke-width="2"/><path d="M-20 12h40M-14 10v-18h28v18M-10 -8v-15M0 -8v-19M10 -8v-15" stroke="#f1d9b6" stroke-width="2" fill="none"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">05 · CANDLE MOMENT</text><text y="111" fill="#b9b6cb" font-size="15">Light, blow out, relight</text></g>
+ <g transform="translate(595 500)"><circle r="44" fill="#25223b" stroke="#c5b7ed" stroke-width="2"/><path d="M-16 -14h32v28h-32zM-10 -5h20M-10 3h14" fill="none" stroke="#f1d9b6" stroke-width="2"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">06 · MAKE A WISH</text><text y="111" fill="#b9b6cb" font-size="15">A wish joins the moment</text></g>
+ <g transform="translate(1000 500)"><circle r="44" fill="#25223b" stroke="#e4bfd0" stroke-width="2"/><path d="M-18 10q9-22 18 0t18 0M-10 -12v-8M0 -17v-8M10 -12v-8" fill="none" stroke="#f1d9b6" stroke-width="2"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">07 · SOUND & LIGHT</text><text y="111" fill="#b9b6cb" font-size="15">Music and celebration effects</text></g>
+ <g transform="translate(1410 500)"><circle r="44" fill="#25223b" stroke="#c5b7ed" stroke-width="2"/><path d="M-16 0a16 16 0 1 0 32 0M0 -16v16l12 8" fill="none" stroke="#f1d9b6" stroke-width="2"/><text y="82" fill="#f5eaf1" font-size="21" font-weight="bold">08 · THE MEMORY</text><text y="111" fill="#b9b6cb" font-size="15">Replay or carry it with you</text></g>
+</g>
+<text x="800" y="625" text-anchor="middle" fill="#8f91ad" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">A PERSONAL EXPERIENCE · NOT A GENERIC TEMPLATE</text>
+</svg>
